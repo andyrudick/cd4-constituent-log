@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CD4 Constituent Experience Log | Caretaker Transition Feedback</title>
+  <style>
+    :root {
+      --navy: #1d3b5c;
+      --navy-dark: #142a42;
+      --accent: #2c6aa0;
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --border: #d5dde5;
+      --text: #1e293b;
+      --muted: #5a6778;
+      --info-bg: #eef5fc;
+      --info-border: #2c6aa0;
+      --box-bg: #f1f4f7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 28px 32px;
+    }
+
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin: 0;
+      color: #dce6f0;
+      font-size: 0.98rem;
+    }
+
+    main {
+      padding: 28px 32px 32px;
+    }
+
+    .notice {
+      background: var(--info-bg);
+      border-left: 4px solid var(--info-border);
+      padding: 14px 16px;
+      border-radius: 4px;
+      margin-bottom: 24px;
+      font-size: 0.93rem;
+      color: #1f364d;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 20px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 18px;
+    }
+
+    .grid .field {
+      margin-bottom: 0;
+    }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+    }
+
+    .req {
+      color: #b91c1c;
+      margin-left: 2px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #fff;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid rgba(44, 106, 160, 0.25);
+      border-color: var(--accent);
+    }
+
+    textarea {
+      min-height: 145px;
+      resize: vertical;
+    }
+
+    .recipients-box {
+      background: var(--box-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 22px 0;
+      font-size: 0.92rem;
+    }
+
+    .recipients-box strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--navy-dark);
+    }
+
+    .recipients-list {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    .recipients-list li {
+      margin-bottom: 4px;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: auto;
+      margin-top: 3px;
+    }
+
+    .checkbox-row label {
+      margin: 0;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    button {
+      border: none;
+      border-radius: 6px;
+      padding: 12px 18px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+      flex: 1 1 240px;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-dark);
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .status {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: var(--navy-dark);
+      min-height: 20px;
+    }
+
+    footer {
+      padding: 16px 32px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      header,
+      main,
+      footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Council District 4 Constituent Experience Log</h1>
+      <p>Documenting constituent services and CD11 office interactions during the CD4 caretaker transition</p>
+    </header>
+
+    <main>
+      <div class="notice">
+        <strong>About This Tool:</strong> Following Mayor Nithya Raman&rsquo;s inauguration and Council President Marqueece Harris-Dawson&rsquo;s appointment of CD11 Councilmember Traci Park as nonvoting caretaker of Council District 4, this form helps CD4 residents compile and send structured records of their constituent service experiences directly to the Office of the Mayor and the Office of the City Controller.
+      </div>
+
+      <form id="experienceForm">
+        <div class="grid">
+          <div class="field">
+            <label for="name">Your Name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+
+          <div class="field">
+            <label for="neighborhood">CD4 Neighborhood <span class="req">*</span></label>
+            <select id="neighborhood" name="neighborhood" required>
+              <option value="" disabled selected>Select your neighborhood...</option>
+              <option value="Encino">Encino</option>
+              <option value="Hollywood / Hollywood Hills">Hollywood / Hollywood Hills</option>
+              <option value="Los Feliz">Los Feliz</option>
+              <option value="Miracle Mile / Mid-Wilshire">Miracle Mile / Mid-Wilshire</option>
+              <option value="Reseda">Reseda</option>
+              <option value="Sherman Oaks">Sherman Oaks</option>
+              <option value="Silver Lake">Silver Lake</option>
+              <option value="Studio City">Studio City</option>
+              <option value="Tarzana">Tarzana</option>
+              <option value="Toluca Lake">Toluca Lake</option>
+              <option value="Other CD4 Area">Other CD4 Area</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="email">Your Email (for follow-up)</label>
+            <input type="email" id="email" name="email" placeholder="resident@example.com" />
+          </div>
+
+          <div class="field">
+            <label for="date">Date of Interaction <span class="req">*</span></label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="field">
+            <label for="method">Method of Contact <span class="req">*</span></label>
+            <select id="method" name="method" required>
+              <option value="Phone Call" selected>Phone Call</option>
+              <option value="Email">Email</option>
+              <option value="In-Person (Field/City Hall Office)">In-Person (Field/City Hall Office)</option>
+              <option value="Community / Neighborhood Council Meeting">Community / Neighborhood Council Meeting</option>
+              <option value="Attempted Contact - No Response">Attempted Contact - No Response</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="issue">Primary Issue / Topic <span class="req">*</span></label>
+            <select id="issue" name="issue" required>
+              <option value="" disabled selected>Select primary issue / topic...</option>
+              <option value="Constituent Services / 311 & 211 Escalation">Constituent Services / 311 &amp; 211 Escalation</option>
+              <option value="Tenant Services / Renter Rights & Assistance">Tenant Services / Renter Rights &amp; Assistance</option>
+              <option value="Housing, Planning, Zoning & Land Use">Housing, Planning, Zoning &amp; Land Use</option>
+              <option value="Homelessness, Outreach & Data">Homelessness, Outreach &amp; Data</option>
+              <option value="LAPD / Public Safety & Emergency Preparedness">LAPD / Public Safety &amp; Emergency Preparedness</option>
+              <option value="Transportation, Traffic & Street Safety">Transportation, Traffic &amp; Street Safety</option>
+              <option value="Environment, Trash & Sustainability">Environment, Trash &amp; Sustainability</option>
+              <option value="Parks, Recreation & Libraries">Parks, Recreation &amp; Libraries</option>
+              <option value="Small Business Resources">Small Business Resources</option>
+              <option value="City Government, Transparency & Public Records">City Government, Transparency &amp; Public Records</option>
+              <option value="Office Responsiveness / Staffing">Office Responsiveness / Staffing</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="description">Description of Interaction <span class="req">*</span></label>
+            <textarea
+              id="description"
+              name="description"
+              placeholder="Describe your interaction with the CD11 caretaker staff or office, including who you spoke with (if known), what assistance was requested, and the outcome or response time..."
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="recipients-box">
+          <strong>Direct Recipients (Pre-addressed on submission):</strong>
+          <ul class="recipients-list">
+            <li><em>Office of Mayor Nithya Raman:</em> mayor.helpdesk@lacity.org</li>
+            <li><em>Office of City Controller Kenneth Mejia:</em> controller.mejia@lacity.org</li>
+          </ul>
+          <div class="checkbox-row">
+            <input type="checkbox" id="ccCd4" name="ccCd4" checked />
+            <label for="ccCd4">Also CC the official Council District 4 inbox (contactCD4@lacity.org) for the public record</label>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Open Email Client &amp; Send Report</button>
+          <button type="button" id="copyBtn" class="btn-secondary">Copy Report Text</button>
+        </div>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+    </main>
+
+    <footer>
+      Independent constituent feedback template. Submissions are sent directly from your own email application to public municipal addresses.
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById("experienceForm");
+      const copyBtn = document.getElementById("copyBtn");
+      const statusEl = document.getElementById("status");
+
+      const MAYOR_EMAIL = "mayor.helpdesk@lacity.org";
+      const CONTROLLER_EMAIL = "controller.mejia@lacity.org";
+      const CD4_EMAIL = "contactCD4@lacity.org";
+
+      function buildReportText() {
+        const name = document.getElementById("name").value.trim();
+        const neighborhood = document.getElementById("neighborhood").value;
+        const email = document.getElementById("email").value.trim() || "Not provided";
+        const date = document.getElementById("date").value;
+        const method = document.getElementById("method").value;
+        const issue = document.getElementById("issue").value;
+        const description = document.getElementById("description").value.trim();
+        const ccCd4 = document.getElementById("ccCd4").checked;
+
+        return [
+          "COUNCIL DISTRICT 4 CONSTITUENT EXPERIENCE LOG",
+          "----------------------------------------------",
+          `Constituent Name: ${name}`,
+          `CD4 Neighborhood: ${neighborhood}`,
+          `Follow-Up Email: ${email}`,
+          `Date of Interaction: ${date}`,
+          `Method of Contact: ${method}`,
+          `Primary Issue / Topic: ${issue}`,
+          `CC CD4 Inbox (Public Record): ${ccCd4 ? "Yes (" + CD4_EMAIL + ")" : "No"}`,
+          "",
+          "Description of Interaction:",
+          description,
+          "",
+          "Recipients:",
+          `- Office of Mayor Nithya Raman (${MAYOR_EMAIL})`,
+          `- Office of City Controller Kenneth Mejia (${CONTROLLER_EMAIL})`
+        ].join("\n");
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!form.reportValidity()) {
+          return;
+        }
+
+        const neighborhood = document.getElementById("neighborhood").value;
+        const issue = document.getElementById("issue").value;
+        const date = document.getElementById("date").value;
+        const ccCd4 = document.getElementById("ccCd4").checked;
+
+        const toList = [MAYOR_EMAIL, CONTROLLER_EMAIL].join(",");
+        const subject = encodeURIComponent(`CD4 Constituent Experience Log - ${neighborhood} - ${issue} (${date})`);
+        const body = encodeURIComponent(buildReportText());
+        const ccParam = ccCd4 ? `&cc=${encodeURIComponent(CD4_EMAIL)}` : "";
+
+        const mailtoUrl = `mailto:${encodeURIComponent(toList)}?subject=${subject}${ccParam}&body=${body}`;
+        window.location.href = mailtoUrl;
+
+        statusEl.textContent = "Opening your email client with the pre-addressed report.";
+      });
+
+      copyBtn.addEventListener("click", async function () {
+        const name = document.getElementById("name").value.trim() || "[Not entered]";
+        const neighborhood = document.getElementById("neighborhood").value || "[Not selected]";
+        const date = document.getElementById("date").value || "[Not selected]";
+        const issue = document.getElementById("issue").value || "[Not selected]";
+        const description = document.getElementById("description").value.trim() || "[Not entered]";
+
+        const text = buildReportText()
+          .replace("[Not entered]", name)
+          .replace("[Not selected]", neighborhood);
+
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const temp = document.createElement("textarea");
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand("copy");
+            document.body.removeChild(temp);
+          }
+          statusEl.textContent = "Report text copied to clipboard.";
+        } catch (err) {
+          statusEl.textContent = "Could not copy automatically. Please select and copy from your email draft.";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
