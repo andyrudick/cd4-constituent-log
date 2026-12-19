@@ -1,0 +1,463 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;CD4 Constituent Experience Log | Caretaker Transition Feedback&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--navy: #1d3b5c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--navy-dark: #142a42;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent: #2c6aa0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg: #f4f6f8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border: #d5dde5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted: #5a6778;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--info-bg: #eef5fc;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--info-border: #2c6aa0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--box-bg: #f1f4f7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 32px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 760px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--navy);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 32px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 0 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.65rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #dce6f0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.98rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>main {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 32px 32px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.notice {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--info-bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 4px solid var(--info-border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 14px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.93rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #1f364d;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(2, minmax(0, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 18px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.field {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid .field {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.full {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-column: 1 / -1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.req {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #b91c1c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-left: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>input,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>input:focus,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select:focus,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline: 2px solid rgba(44, 106, 160, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 145px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resize: vertical;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.recipients-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--box-bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 16px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 22px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.recipients-box strong {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--navy-dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.recipients-list {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 0 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-left: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.recipients-list li {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.checkbox-row {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.checkbox-row input[type="checkbox"] {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.checkbox-row label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.actions {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: background 0.15s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--navy);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 1 1 240px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--navy-dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-secondary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-secondary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #cbd5e1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.status {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--navy-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 16px 32px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.84rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 640px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>header,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>main,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding-left: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding-right: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;Council District 4 Constituent Experience Log&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Documenting constituent services and CD11 office interactions during the CD4 caretaker transition&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="notice"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;About This Tool:&lt;/strong&gt; Following Mayor Nithya Raman&amp;rsquo;s inauguration and Council President Marqueece Harris-Dawson&amp;rsquo;s appointment of CD11 Councilmember Traci Park as nonvoting caretaker of Council District 4, this form helps CD4 residents compile and send structured records of their constituent service experiences directly to the Office of the Mayor and the Office of the City Controller.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;form id="experienceForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="name"&gt;Your Name &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="text" id="name" name="name" placeholder="Jane Doe" required /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="neighborhood"&gt;CD4 Neighborhood &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="neighborhood" name="neighborhood" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="" disabled selected&gt;Select your neighborhood...&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Encino"&gt;Encino&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Hollywood / Hollywood Hills"&gt;Hollywood / Hollywood Hills&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Los Feliz"&gt;Los Feliz&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Miracle Mile / Mid-Wilshire"&gt;Miracle Mile / Mid-Wilshire&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Reseda"&gt;Reseda&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Sherman Oaks"&gt;Sherman Oaks&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Silver Lake"&gt;Silver Lake&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Studio City"&gt;Studio City&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Tarzana"&gt;Tarzana&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Toluca Lake"&gt;Toluca Lake&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Other CD4 Area"&gt;Other CD4 Area&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="email"&gt;Your Email (for follow-up)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="email" id="email" name="email" placeholder="resident@example.com" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="date"&gt;Date of Interaction &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="date" id="date" name="date" required /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="method"&gt;Method of Contact &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="method" name="method" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Phone Call" selected&gt;Phone Call&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Email"&gt;Email&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="In-Person (Field/City Hall Office)"&gt;In-Person (Field/City Hall Office)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Community / Neighborhood Council Meeting"&gt;Community / Neighborhood Council Meeting&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Attempted Contact - No Response"&gt;Attempted Contact - No Response&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="issue"&gt;Primary Issue / Topic &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="issue" name="issue" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="" disabled selected&gt;Select primary issue / topic...&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Constituent Services / 311 &amp; 211 Escalation"&gt;Constituent Services / 311 &amp;amp; 211 Escalation&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Tenant Services / Renter Rights &amp; Assistance"&gt;Tenant Services / Renter Rights &amp;amp; Assistance&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Housing, Planning, Zoning &amp; Land Use"&gt;Housing, Planning, Zoning &amp;amp; Land Use&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Homelessness, Outreach &amp; Data"&gt;Homelessness, Outreach &amp;amp; Data&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="LAPD / Public Safety &amp; Emergency Preparedness"&gt;LAPD / Public Safety &amp;amp; Emergency Preparedness&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Transportation, Traffic &amp; Street Safety"&gt;Transportation, Traffic &amp;amp; Street Safety&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Environment, Trash &amp; Sustainability"&gt;Environment, Trash &amp;amp; Sustainability&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Parks, Recreation &amp; Libraries"&gt;Parks, Recreation &amp;amp; Libraries&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Small Business Resources"&gt;Small Business Resources&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="City Government, Transparency &amp; Public Records"&gt;City Government, Transparency &amp;amp; Public Records&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Office Responsiveness / Staffing"&gt;Office Responsiveness / Staffing&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="Other"&gt;Other&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="field full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="description"&gt;Description of Interaction &lt;span class="req"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;textarea</p>
+<p class="p1"><span class="Apple-converted-space">              </span>id="description"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>name="description"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>placeholder="Describe your interaction with the CD11 caretaker staff or office, including who you spoke with (if known), what assistance was requested, and the outcome or response time..."</p>
+<p class="p1"><span class="Apple-converted-space">              </span>required</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="recipients-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Direct Recipients (Pre-addressed on submission):&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="recipients-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;em&gt;Office of Mayor Nithya Raman:&lt;/em&gt; mayor.helpdesk@lacity.org&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;em&gt;Office of City Controller Kenneth Mejia:&lt;/em&gt; controller.mejia@lacity.org&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="checkbox-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input type="checkbox" id="ccCd4" name="ccCd4" checked /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="ccCd4"&gt;Also CC the official Council District 4 inbox (contactCD4@lacity.org) for the public record&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button type="submit" class="btn-primary"&gt;Open Email Client &amp;amp; Send Report&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button type="button" id="copyBtn" class="btn-secondary"&gt;Copy Report Text&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="status" class="status" role="status" aria-live="polite"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Independent constituent feedback template. Submissions are sent directly from your own email application to public municipal addresses.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>(function () {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const form = document.getElementById("experienceForm");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const copyBtn = document.getElementById("copyBtn");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const statusEl = document.getElementById("status");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const MAYOR_EMAIL = "mayor.helpdesk@lacity.org";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const CONTROLLER_EMAIL = "controller.mejia@lacity.org";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const CD4_EMAIL = "contactCD4@lacity.org";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function buildReportText() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const name = document.getElementById("name").value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const neighborhood = document.getElementById("neighborhood").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const email = document.getElementById("email").value.trim() || "Not provided";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const date = document.getElementById("date").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const method = document.getElementById("method").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const issue = document.getElementById("issue").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const description = document.getElementById("description").value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ccCd4 = document.getElementById("ccCd4").checked;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>return [</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"COUNCIL DISTRICT 4 CONSTITUENT EXPERIENCE LOG",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"----------------------------------------------",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`Constituent Name: ${name}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`CD4 Neighborhood: ${neighborhood}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`Follow-Up Email: ${email}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`Date of Interaction: ${date}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`Method of Contact: ${method}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`Primary Issue / Topic: ${issue}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`CC CD4 Inbox (Public Record): ${ccCd4 ? "Yes (" + CD4_EMAIL + ")" : "No"}`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"Description of Interaction:",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>description,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"Recipients:",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`- Office of Mayor Nithya Raman (${MAYOR_EMAIL})`,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>`- Office of City Controller Kenneth Mejia (${CONTROLLER_EMAIL})`</p>
+<p class="p1"><span class="Apple-converted-space">        </span>].join("\n");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>form.addEventListener("submit", function (event) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>event.preventDefault();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!form.reportValidity()) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const neighborhood = document.getElementById("neighborhood").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const issue = document.getElementById("issue").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const date = document.getElementById("date").value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ccCd4 = document.getElementById("ccCd4").checked;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const toList = [MAYOR_EMAIL, CONTROLLER_EMAIL].join(",");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const subject = encodeURIComponent(`CD4 Constituent Experience Log - ${neighborhood} - ${issue} (${date})`);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const body = encodeURIComponent(buildReportText());</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ccParam = ccCd4 ? `&amp;cc=${encodeURIComponent(CD4_EMAIL)}` : "";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const mailtoUrl = `mailto:${encodeURIComponent(toList)}?subject=${subject}${ccParam}&amp;body=${body}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.location.href = mailtoUrl;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>statusEl.textContent = "Opening your email client with the pre-addressed report.";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>copyBtn.addEventListener("click", async function () {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const name = document.getElementById("name").value.trim() || "[Not entered]";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const neighborhood = document.getElementById("neighborhood").value || "[Not selected]";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const date = document.getElementById("date").value || "[Not selected]";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const issue = document.getElementById("issue").value || "[Not selected]";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const description = document.getElementById("description").value.trim() || "[Not entered]";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const text = buildReportText()</p>
+<p class="p1"><span class="Apple-converted-space">          </span>.replace("[Not entered]", name)</p>
+<p class="p1"><span class="Apple-converted-space">          </span>.replace("[Not selected]", neighborhood);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (navigator.clipboard &amp;&amp; navigator.clipboard.writeText) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>await navigator.clipboard.writeText(text);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const temp = document.createElement("textarea");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>temp.value = text;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(temp);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>temp.select();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.execCommand("copy");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.removeChild(temp);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>statusEl.textContent = "Report text copied to clipboard.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} catch (err) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>statusEl.textContent = "Could not copy automatically. Please select and copy from your email draft.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>})();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
