@@ -223,6 +223,14 @@
       text-align: center;
     }
 
+    footer p {
+      margin: 0 0 6px;
+    }
+
+    footer p:last-child {
+      margin-bottom: 0;
+    }
+
     @media (max-width: 640px) {
       .grid {
         grid-template-columns: 1fr;
@@ -261,16 +269,15 @@
             <select id="neighborhood" name="neighborhood" required>
               <option value="" disabled selected>Select your neighborhood...</option>
               <option value="Encino">Encino</option>
-              <option value="Hollywood / Hollywood Hills">Hollywood / Hollywood Hills</option>
+              <option value="Hollywood">Hollywood</option>
+              <option value="Hollywood Hills">Hollywood Hills</option>
               <option value="Los Feliz">Los Feliz</option>
-              <option value="Miracle Mile / Mid-Wilshire">Miracle Mile / Mid-Wilshire</option>
-              <option value="Reseda">Reseda</option>
+              <option value="Reseda (split area)">Reseda (split area)</option>
               <option value="Sherman Oaks">Sherman Oaks</option>
-              <option value="Silver Lake">Silver Lake</option>
-              <option value="Studio City">Studio City</option>
-              <option value="Tarzana">Tarzana</option>
-              <option value="Toluca Lake">Toluca Lake</option>
-              <option value="Other CD4 Area">Other CD4 Area</option>
+              <option value="Silver Lake (split area)">Silver Lake (split area)</option>
+              <option value="Studio City & Cahuenga Pass">Studio City &amp; Cahuenga Pass</option>
+              <option value="Van Nuys (split area)">Van Nuys (split area)</option>
+              <option value="Other CD4 Area (verify via address lookup)">Other CD4 Area (verify via address lookup)</option>
             </select>
           </div>
 
@@ -347,7 +354,8 @@
     </main>
 
     <footer>
-      Independent constituent feedback template. Submissions are sent directly from your own email application to public municipal addresses.
+      <p><strong>Disclaimer:</strong> This is not an official City of Los Angeles website. It is an independent constituent feedback tool created by a Council District 4 resident for use by other CD4 constituents prior to the special election.</p>
+      <p>Submissions are sent directly from your own email application to public municipal addresses.</p>
     </footer>
   </div>
 
